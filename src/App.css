@@ -1,0 +1,80 @@
+main{
+  width: 100%;
+  height: 100vh;
+  float: left;
+  background: #ccc;
+}
+section{
+  width: 100%;
+  height: 70vh;
+  background: linear-gradient(#ff4141 30%,#fff 90%);
+}
+section img{
+  width: 400px;
+  height: auto;
+  margin-left: 39%;
+  margin-top: 10vh;
+}
+section h1{
+  text-align: center;
+  margin-top: 5vh;
+  font-family: 'Poppins', sans-serif;
+}
+section p{
+  width: 1200px;
+  font-size: 20px;
+  margin-top: 5vh;
+  text-align: center;
+  margin-left: 18%;
+  font-family: 'Poppins', sans-serif;
+}
+section a {
+  display: inline-block;
+  margin-top: 5vh;
+  margin-left: 40%;
+  padding: 12px 24px;
+  background-color: #ff4141;
+  color: #ccc;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+}
+
+footer{
+  width: 100%;
+  height: 30vh;
+  background: linear-gradient(#fff 0%, #333 100%);
+}
+footer small{
+  width: 100%;
+  text-align: center;
+  float: left;
+  margin-top: 4vh;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #000;
+}
+#social{
+  width: 60%;
+  height: 10vh;
+  float: left;
+  margin-left: 20%;
+  margin-top: 10vh;
+  background: #ff4141;
+  border-radius: 200px;
+}
+.rs{
+  width: 5%;
+  height: auto;
+  aspect-ratio: 1/1;
+  float: left;
+  background: #ccc;
+  margin-left: 21%;
+  margin-top: 2vh;
+  border-radius: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
